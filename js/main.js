@@ -10,6 +10,11 @@ const user = {
   },
 };
 
-const { name, email, account } = user;
-console.log(name, email);
-console.log(account);
+// const { name, email, account } = user;
+// console.log(name, email);
+// console.log(account);
+
+// rest
+const { name, age, ...contacts } = user;
+console.log(name, age);
+console.log(contacts);
