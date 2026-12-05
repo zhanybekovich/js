@@ -1,19 +1,20 @@
-// this in arrow functions
+// Object.create
 
-// const person = {
-//   name: "Tom",
-//   say: () => console.log(this.name),
-// };
-
-// person.say();
-
-const person = {
-  name: "Tom",
-  hello() {
-    console.log("Hello");
-    let say = () => console.log(`My name is ${this.name}`);
-    say();
+const tom = Object.create(Object.prototype, {
+  name: {
+    value: "Tom",
+    enumerable: true,
+    writable: false,
   },
-};
+  age: {
+    value: 25,
+  },
+  print: {
+    value: function () {
+      console.log(`Name: ${this.name}. Age: ${this.age}`);
+    },
+  },
+});
 
-person.hello();
+console.log(tom.name);
+tom.print();
