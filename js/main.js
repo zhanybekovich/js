@@ -1,23 +1,42 @@
-// constructor
-function Person(name, age) {
-  this.name = name;
-  this.age = age;
-  this.sayHello = function () {
-    console.log(`Person ${this.name} says Hello`);
+// encapsulation
+// function User(uName, uAge) {
+//   this.name = uName;
+//   let _age = uAge;
+//   this.print = function () {
+//     console.log(`Name: ${this.name}. Age: ${_age}.`);
+//   };
+// }
+
+// const tom = new User("Tom", 25);
+// tom.print();
+// tom._age;
+
+// getter, setter
+function User(uName, uAge) {
+  this.name = uName;
+  let _age = uAge;
+
+  // getter
+  this.getAge = function () {
+    return _age;
+  };
+
+  // setter
+  this.setAge = function (age) {
+    if (age > 0 && age < 110) {
+      _age = age;
+    } else {
+      console.log("Value error!");
+    }
+  };
+
+  this.print = function () {
+    console.log(`Name: ${this.name}. Age: ${_age}.`);
   };
 }
 
-Person.prototype.print = function () {
-  console.log(`Name: ${this.name}. Age: ${this.age}.`);
-};
-
-function Employee(name, age, company) {
-  Person.call(this, name, age);
-  this.company = company;
-  this.work = function () {
-    console.log(`${this.name} works in ${this.company}.`);
-  };
-}
-
-Employee.prototype = Object.create(Person.prototype);
-Employee.prototype.constructor = Employee;
+const tom = new User("Tom", 25);
+tom.print();
+console.log(tom.getAge());
+tom.setAge(20);
+console.log(tom.getAge());
