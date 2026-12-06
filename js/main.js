@@ -1,7 +1,17 @@
-// constant objects
-// prevent extensions
-const tom = { name: "Tom" };
-Object.preventExtensions(tom);
-tom.company = "ACME";
+// classes
+class Person {
+  name;
+  age;
 
-console.log(tom.company);
+  constructor(name, age) {
+    ((this.name = name), (this.age = age));
+  }
+
+  print() {
+    console.log(this.name, this.age);
+  }
+}
+
+const tom = new Person("tom", 25);
+console.log(tom);
+tom.print();
