@@ -1,33 +1,19 @@
-// class method override
-class Person {
-  constructor(name, age) {
-    this.name = name;
-    this.age = age;
-  }
+// arrays
 
-  print() {
-    console.log(this.name, this.age);
-  }
-}
+// empty array
+const users = new Array();
+console.log(users);
 
-class Employee extends Person {
-  constructor(name, age, company) {
-    super(name, age);
-    this.company = company;
-  }
+const people = [];
+console.log(people);
 
-  print() {
-    super.print();
-    console.log("Company", this.company);
-  }
+// array from
+const arr = Array.from("Hello");
+console.log(arr);
 
-  work() {
-    console.log("employee is working");
-  }
-}
+const numbers = [1, 2, 3, 4];
+const arr2 = Array.from(numbers, (n) => n * 2);
+console.log(arr2);
 
-const tom = new Person("Tom", 25);
-tom.print();
-
-const bob = new Employee("Bob", 35, "ACME");
-bob.print();
+// length
+console.log(arr2.length);
