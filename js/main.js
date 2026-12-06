@@ -1,10 +1,7 @@
-// optional chaining
-const tom = null;
-const bob = { name: "Bob" };
+// constant objects
+// prevent extensions
+const tom = { name: "Tom" };
+Object.preventExtensions(tom);
+tom.company = "ACME";
 
-function print(person) {
-  console.log(person?.name);
-}
-
-print(tom);
-print(bob);
+console.log(tom.company);
