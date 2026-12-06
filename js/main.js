@@ -1,25 +1,25 @@
-// private methods
+// get, set
 class Person {
-  #name;
-  #age;
+  #ageValue = 1;
   constructor(name, age) {
-    this.#name = name;
-    this.#age = age;
+    this.name = name;
+    this.age = age;
   }
 
-  print() {
-    console.log(this.#name, this.#age);
+  get age() {
+    return this.#ageValue;
   }
 
-  #checkName(name) {
-    if (name !== "admin") {
-      return name;
-    }
+  set age(value) {
+    if (value > 0 && value < 110) this.#ageValue = value;
   }
 }
 
 const tom = new Person("tom", 25);
-tom.print();
+console.log(tom.age);
 
-// error
-// tom.#name = "bob";
+tom.age = -2;
+console.log(tom.age);
+
+tom.age = 15;
+console.log(tom.age);
