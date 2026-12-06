@@ -1,4 +1,4 @@
-// class inheritance with constructor
+// class method override
 class Person {
   constructor(name, age) {
     this.name = name;
@@ -15,6 +15,12 @@ class Employee extends Person {
     super(name, age);
     this.company = company;
   }
+
+  print() {
+    super.print();
+    console.log("Company", this.company);
+  }
+
   work() {
     console.log("employee is working");
   }
