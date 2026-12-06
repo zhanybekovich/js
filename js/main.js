@@ -1,31 +1,26 @@
-// array methods
+// string
 
-// add
-const people = [];
-people.push("tom");
+const str = "hello";
 
-console.log(people);
+// length
+console.log(str.length);
 
-// unshift
-people.unshift("marry");
-console.log(people);
+// repeat
+console.log(str.repeat(2));
 
-// splice
-people.splice(1, 0, "alice", "alex", "kate");
-console.log(people);
+// indexOf/lastIndexOf
+console.log(str.indexOf("h"));
+console.log(str.lastIndexOf("l"));
 
-// pop
-people.pop();
-console.log(people);
+// includes
+console.log(str.includes("e"));
 
-// shift
-people.shift();
-console.log(people);
+// substring
+console.log(str.substring(1, 3));
 
-// remove with splice
-// people.splice(1, 1);
-// console.log(people);
+// charAt
+console.log(str.charAt(2));
 
-// join
-const str = people.join("***");
-console.log(str);
+// padStart/padEnd
+console.log(str.padStart(10, "*"));
+console.log(str.padEnd(10, "*"));
