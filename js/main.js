@@ -1,5 +1,10 @@
-// destructuring array
-const users = ["Tom", "Sam", "Bob", "Pete", "Gary"];
-const [a, b, ...others] = users;
-console.log(a, b);
-console.log(others);
+// optional chaining
+const tom = null;
+const bob = { name: "Bob" };
+
+function print(person) {
+  console.log(person?.name);
+}
+
+print(tom);
+print(bob);
