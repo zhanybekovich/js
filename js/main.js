@@ -1,4 +1,4 @@
-// private attributes
+// private methods
 class Person {
   #name;
   #age;
@@ -9,6 +9,12 @@ class Person {
 
   print() {
     console.log(this.#name, this.#age);
+  }
+
+  #checkName(name) {
+    if (name !== "admin") {
+      return name;
+    }
   }
 }
 
