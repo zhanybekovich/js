@@ -1,27 +1,27 @@
-// class inheritance
+// class inheritance with constructor
 class Person {
-  name;
-  age;
+  constructor(name, age) {
+    this.name = name;
+    this.age = age;
+  }
+
   print() {
     console.log(this.name, this.age);
   }
 }
 
 class Employee extends Person {
-  company;
+  constructor(name, age, company) {
+    super(name, age);
+    this.company = company;
+  }
   work() {
     console.log("employee is working");
   }
 }
 
-const tom = new Person();
-tom.name = "tom";
-tom.age = 25;
+const tom = new Person("Tom", 25);
 tom.print();
 
-const bob = new Employee();
-bob.name = "bob";
-bob.age = 35;
-bob.company = "ACME";
+const bob = new Employee("Bob", 35, "ACME");
 bob.print();
-bob.work();
