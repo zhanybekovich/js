@@ -1,25 +1,21 @@
-// get, set
+// static methods & attributes
 class Person {
-  #ageValue = 1;
+  static retirementAge = 65;
   constructor(name, age) {
     this.name = name;
     this.age = age;
   }
 
-  get age() {
-    return this.#ageValue;
+  print() {
+    console.log(this.name, this.age);
   }
 
-  set age(value) {
-    if (value > 0 && value < 110) this.#ageValue = value;
+  static printClassInfo() {
+    console.log("static method");
   }
 }
 
-const tom = new Person("tom", 25);
-console.log(tom.age);
-
-tom.age = -2;
-console.log(tom.age);
-
-tom.age = 15;
-console.log(tom.age);
+console.log(Person.retirementAge);
+Person.retirementAge = 60;
+console.log(Person.retirementAge);
+Person.printClassInfo();
