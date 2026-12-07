@@ -1,26 +1,28 @@
-// string
+// Regex
 
-const str = "hello";
+// define regex
+const myExp1 = /hello/;
+const myExp2 = new RegExp("hello");
 
-// length
-console.log(str.length);
+// test
+const initialText = "hello world";
+const exp = /hello/;
+const result = exp.test(initialText);
+console.log(result);
 
-// repeat
-console.log(str.repeat(2));
+// exec -> returns the found part or null
+const initialText2 = "hi all";
+const res2 = exp.exec(initialText2);
+console.log(res2); // null
 
-// indexOf/lastIndexOf
-console.log(str.indexOf("h"));
-console.log(str.lastIndexOf("l"));
+// any symbol
+const exp2 = /.../;
+console.log(exp2.test("hello"));
 
-// includes
-console.log(str.includes("e"));
+// only symbol a
+const exp3 = /a/;
+console.log(exp3.test("hi"));
 
-// substring
-console.log(str.substring(1, 3));
-
-// charAt
-console.log(str.charAt(2));
-
-// padStart/padEnd
-console.log(str.padStart(10, "*"));
-console.log(str.padEnd(10, "*"));
+// or
+const exp4 = /a|b/;
+console.log(exp4.test("bob"));
