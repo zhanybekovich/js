@@ -1,21 +1,8 @@
-// Regex syntax
-// [xyz] -> any of x, y or z === x|y|z
-// [^xyz] -> any except x,y,z
-// [a-zA-z] -> range from a-z or A-Z
+// Regex Quantifiers
 
-// meta symbols
-// \d -> digits 0-9
-// \D -> any symbol that is not digit
-// \w -> any letter or digit or _ sign
-// \W -> any symbol that is not letter, digit or _
-// \s -> space
-// \S -> any symbol that is not space
-// ^ -> str starts with
-// $ -> end of string
-// \b -> start or end
-
-// flags
-// g -> global
-// i -> ignore case
-// m -> multiline
-// s ->
+// * -> any number of repeats
+// ? -> single occurrence or absence /h?ome/
+// + -> one or more repetitions of a sequence of chars
+// {n} -> corresponds to n repetitions of the preceding character h{3}
+// {n/} -> corresponds to n or more repetitions of the preceding character h{3,}
+// {n, m} -> corresponds to between n and m repetitions of the preceding character h{2, 3}
