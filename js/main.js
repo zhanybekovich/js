@@ -1,28 +1,21 @@
-// Regex
+// Regex syntax
+// [xyz] -> any of x, y or z === x|y|z
+// [^xyz] -> any except x,y,z
+// [a-zA-z] -> range from a-z or A-Z
 
-// define regex
-const myExp1 = /hello/;
-const myExp2 = new RegExp("hello");
+// meta symbols
+// \d -> digits 0-9
+// \D -> any symbol that is not digit
+// \w -> any letter or digit or _ sign
+// \W -> any symbol that is not letter, digit or _
+// \s -> space
+// \S -> any symbol that is not space
+// ^ -> str starts with
+// $ -> end of string
+// \b -> start or end
 
-// test
-const initialText = "hello world";
-const exp = /hello/;
-const result = exp.test(initialText);
-console.log(result);
-
-// exec -> returns the found part or null
-const initialText2 = "hi all";
-const res2 = exp.exec(initialText2);
-console.log(res2); // null
-
-// any symbol
-const exp2 = /.../;
-console.log(exp2.test("hello"));
-
-// only symbol a
-const exp3 = /a/;
-console.log(exp3.test("hi"));
-
-// or
-const exp4 = /a|b/;
-console.log(exp4.test("bob"));
+// flags
+// g -> global
+// i -> ignore case
+// m -> multiline
+// s ->
