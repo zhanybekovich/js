@@ -1,17 +1,28 @@
 // Date
 
-// Define date
-const currentDate = new Date();
-console.log(currentDate);
+// getDate() -> returns day of the month
+console.log(new Date().getDate());
 
-// by milliseconds
-const myDate = new Date(1359270000000);
-console.log(myDate);
+// getDay() -> returns the day of the week (sunday=0, saturday=6)
+console.log(new Date().getDay());
 
-// by day-month-year
-const myDate2 = new Date("27 March 2009"); // 3/27/2009 or "3 27 2009"
-console.log(myDate2);
+// getMonth() -> returns number of the month (january=0)
+console.log(new Date().getMonth());
 
-// by date params
-const myDate3 = new Date(2012, 11, 25, 18, 30, 20, 10); // params: year, month, day, hours, minutes, seconds, milliseconds
-console.log(myDate3);
+// getFullYear() -> returns the year
+console.log(new Date().getFullYear());
+
+// toDateString() -> returns full date as string
+console.log(new Date().toDateString());
+
+// getHours()
+console.log(new Date().getHours());
+
+// getMinutes()
+console.log(new Date().getMinutes());
+
+// getMilliseconds()
+console.log(new Date().getMilliseconds());
+
+// toTimeString()
+console.log(new Date().toTimeString());
