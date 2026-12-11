@@ -1,9 +1,14 @@
-// Number
+// Generator
 
-console.log(Number.MAX_VALUE);
+function* getNumber() {
+  yield 5;
+  yield 25;
+  yield 125;
+}
 
-console.log(Number.MIN_VALUE);
+const numGenerator = getNumber();
 
-console.log(isNaN(true));
-console.log(isNaN("hello"));
-console.log(isNaN(5));
+console.log(numGenerator.next());
+console.log(numGenerator.next());
+console.log(numGenerator.next());
+console.log(numGenerator.next());
