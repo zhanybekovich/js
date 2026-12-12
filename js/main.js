@@ -1,16 +1,11 @@
-// create element
-const h1 = document.createElement("h1");
-console.log(h1);
+// get attribute
+const el = document.getElementById("home");
+console.log(el.getAttribute("id"));
 
-// create textNode
-const title = document.createTextNode("Hello");
-console.log(title);
+// set attribute
+el.setAttribute("href", "/hello");
+console.log(el);
 
-// add element to DOM
-h1.appendChild(title);
-console.log(h1);
-
-document.body.appendChild(h1);
-
-// remove
-document.body.removeChild(h1);
+// remove attribute
+el.removeAttribute("id");
+console.log(el.getAttribute("id"));
