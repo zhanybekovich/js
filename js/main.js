@@ -1,16 +1,21 @@
-// get elements
+// traversing DOM
 
-// by ID
-document.getElementById("id");
+// childNodes -> collection of child nodes
+// children
+// firstChild
+// firstElementChild
+// lastChild
+// lastChildElement
+// previousSibling
+// nextSibling
+// previousElementSibling
+// nextElementSibling
+// ownerDocument
+// parentNode
+// parentElement
+// nodeName
+// nodeType
+// nodeValue
 
-// by tag name
-document.getElementsByTagName("a");
-
-// by class name
-document.getElementsByClassName("className");
-
-// query selector
-document.querySelector("selector");
-
-// query selector all
-document.querySelectorAll("selector");
+// hasChildeNodes
+console.log(document.getElementById("hello").hasChildNodes()); // true or false
