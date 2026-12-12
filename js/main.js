@@ -1,13 +1,16 @@
-// element
+// create element
+const h1 = document.createElement("h1");
+console.log(h1);
 
-// attributes
-// tagName
-// textContent
-// innerText
-// innerHTML
+// create textNode
+const title = document.createTextNode("Hello");
+console.log(title);
 
-const div = document.getElementById("hello");
-console.log(div.tagName);
-console.log(div.textContent);
-console.log(div.innerText);
-console.log(div.innerHTML);
+// add element to DOM
+h1.appendChild(title);
+console.log(h1);
+
+document.body.appendChild(h1);
+
+// remove
+document.body.removeChild(h1);
