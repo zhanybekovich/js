@@ -1,21 +1,13 @@
-// traversing DOM
+// element
 
-// childNodes -> collection of child nodes
-// children
-// firstChild
-// firstElementChild
-// lastChild
-// lastChildElement
-// previousSibling
-// nextSibling
-// previousElementSibling
-// nextElementSibling
-// ownerDocument
-// parentNode
-// parentElement
-// nodeName
-// nodeType
-// nodeValue
+// attributes
+// tagName
+// textContent
+// innerText
+// innerHTML
 
-// hasChildeNodes
-console.log(document.getElementById("hello").hasChildNodes()); // true or false
+const div = document.getElementById("hello");
+console.log(div.tagName);
+console.log(div.textContent);
+console.log(div.innerText);
+console.log(div.innerHTML);
