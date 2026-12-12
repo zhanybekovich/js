@@ -1,14 +1,14 @@
-// weak set - similar to set but it can store unique values
+// DOM
 
-// empty set
-const mySet = new WeakSet();
+console.log(document.title);
+console.log(document.lastModified);
+console.log(document.domain);
+console.log(document.URL);
 
-// init
-const mySet2 = new WeakSet([
-  { name: "Tom", age: 24 },
-  { name: "Alice", age: 45 },
-]);
+// get all images
+const images = document.images;
+console.log(images);
 
-// add
-mySet2.add({ name: "Bob", age: 45 });
-console.log(mySet2);
+// get all links
+const links = document.links;
+console.log(links);
