@@ -1,23 +1,28 @@
-// Set
+// Map object
 
-// create set
-const mySet = new Set();
-console.log(mySet);
+// create map
+const myMap = new Map();
 
-// create set from arr
-const mySet2 = new Set([1, 2, 3, 4, 5]);
-console.log(mySet2);
+// init map
+const myMap2 = new Map([
+  [1, "a"],
+  [2, "b"],
+  [3, "c"],
+]);
 
-// set size
-console.log(mySet2.size);
+// map size
+console.log(myMap2.size);
 
 // add
-mySet2.add(6).add(7).add(8);
-console.log(mySet2);
+myMap2.set(4, "d");
+console.log(myMap2);
 
-// delete
-mySet2.delete(2);
-console.log(mySet2);
+// get element by key
+console.log(myMap2.get(2));
 
 // has
-console.log(mySet2.has(2));
+console.log(myMap2.has(3));
+
+// delete
+myMap2.delete(1);
+console.log(myMap2);
