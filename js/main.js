@@ -1,14 +1,16 @@
-// DOM
+// get elements
 
-console.log(document.title);
-console.log(document.lastModified);
-console.log(document.domain);
-console.log(document.URL);
+// by ID
+document.getElementById("id");
 
-// get all images
-const images = document.images;
-console.log(images);
+// by tag name
+document.getElementsByTagName("a");
 
-// get all links
-const links = document.links;
-console.log(links);
+// by class name
+document.getElementsByClassName("className");
+
+// query selector
+document.querySelector("selector");
+
+// query selector all
+document.querySelectorAll("selector");
