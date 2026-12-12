@@ -1,11 +1,23 @@
-// get attribute
+// style attribute
 const el = document.getElementById("home");
-console.log(el.getAttribute("id"));
+console.log(el.style);
+console.log(el.style.color);
+console.log(el.style.fontSize);
 
-// set attribute
-el.setAttribute("href", "/hello");
+// class name
+console.log(el.className);
+
+// class list
+console.log(el.classList);
+
+// add class
+el.classList.add("hero");
 console.log(el);
 
-// remove attribute
-el.removeAttribute("id");
-console.log(el.getAttribute("id"));
+// remove class
+el.classList.remove("hero");
+console.log(el);
+
+// toggle class
+el.classList.toggle("btn");
+console.log(el);
