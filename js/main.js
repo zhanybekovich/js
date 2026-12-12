@@ -1,28 +1,14 @@
-// Map object
+// weak set - similar to set but it can store unique values
 
-// create map
-const myMap = new Map();
+// empty set
+const mySet = new WeakSet();
 
-// init map
-const myMap2 = new Map([
-  [1, "a"],
-  [2, "b"],
-  [3, "c"],
+// init
+const mySet2 = new WeakSet([
+  { name: "Tom", age: 24 },
+  { name: "Alice", age: 45 },
 ]);
 
-// map size
-console.log(myMap2.size);
-
 // add
-myMap2.set(4, "d");
-console.log(myMap2);
-
-// get element by key
-console.log(myMap2.get(2));
-
-// has
-console.log(myMap2.has(3));
-
-// delete
-myMap2.delete(1);
-console.log(myMap2);
+mySet2.add({ name: "Bob", age: 45 });
+console.log(mySet2);
