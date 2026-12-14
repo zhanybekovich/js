@@ -3,25 +3,32 @@
   <head>
     <meta charset="utf-8" />
     <title>JS</title>
+    <style>
+      #blueRect {
+        width: 100px;
+        height: 100px;
+        background-color: blue;
+      }
+      #redRect {
+        width: 50px;
+        height: 50px;
+        background-color: red;
+      }
+    </style>
   </head>
   <body>
-    <img src="" alt="" />
-    <div id="hello">
-      <a href="/hello">Hello</a>
+    <div id="blueRect">
+      <div id="redRect"></div>
     </div>
-    <a
-      id="home"
-      class="link"
-      href="index.html"
-      style="color: blue; font-size: 20px"
-      >Home</a
-    >
-    <div
-      id="rect"
-      onclick="btn_click()"
-      style="width: 50px; height: 50px; background-color: blue"
-    ></div>
-    <button id="btn">Click Me</div>
+    <script>
+      const redRect = document.getElementById("redRect");
+      redRect.addEventListener("click", () => console.log("redRect"));
+
+      const blueRect = document.getElementById("blueRect");
+      blueRect.addEventListener("click", () => console.log("blueRect"));
+
+      document.body.addEventListener("click", () => console.log("body"));
+    </script>
     <script defer src="js/main.js"></script>
   </body>
 </html>
