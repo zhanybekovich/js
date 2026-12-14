@@ -4,4 +4,8 @@ function btn_click() {
   console.log("Clicked", ++clicks);
 }
 
-document.getElementById("btn").onclick = btn_click;
+const btn = document.getElementById("btn");
+btn.addEventListener("click", btn_click);
+
+// remove listener
+btn.removeEventListener("click", btn_click);
