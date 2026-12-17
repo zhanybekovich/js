@@ -1,13 +1,19 @@
+// getting form by name
+const searchForm = document.search;
+
+// getting by name from forms collection
+const searchForm2 = document.forms["search"];
+
+// attributes
 /**
- * Programmatically call event
+ * name
+ * elements
+ * length
+ * action
+ * method
  */
 
-const event = new MouseEvent("click");
-const link = document.getElementById("link");
-
-link.addEventListener("click", (e) => {
-  console.log("Link is clicked!");
-  e.preventDefault();
-});
-
-link.dispatchEvent(event);
+console.log(searchForm.elements);
+console.log(searchForm.name);
+console.log(searchForm.action);
+console.log(searchForm.method);
