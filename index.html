@@ -2,22 +2,53 @@
 <html>
   <head>
     <meta charset="utf-8" />
-    <title>JS</title>
+    <title>METANIT.COM</title>
     <style>
-      #blueRect {
-        width: 100px;
-        height: 100px;
-        background-color: blue;
+      input {
+        width: 150px;
       }
-      #redRect {
-        width: 50px;
-        height: 50px;
-        background-color: red;
+      input:invalid {
+        border-color: red;
+      }
+      input:valid {
+        border-color: green;
       }
     </style>
   </head>
   <body>
-    <form id="search" name="search"></form>
-    <script defer src="js/main.js"></script>
+    <form id="registerForm" name="registerForm" method="post" action="register">
+      <p>
+        <label for="username">Username:</label><br />
+        <input
+          id="username"
+          name="username"
+          maxlength="20"
+          minlength="3"
+          required
+        />
+      </p>
+      <p>
+        <label for="email">Email:</label><br />
+        <input type="email" id="email" name="email" required />
+      </p>
+      <p>
+        <label for="age">Age:</label><br />
+        <input type="number" id="age" name="age" min="1" max="110" value="18" />
+      </p>
+      <button type="submit" id="submit" name="submit">Register</button>
+    </form>
+
+    <script>
+      const emailField = document.getElementById("email");
+      emailField.addEventListener("change", validateEmail);
+
+      function validateEmail() {
+        console.log("Can be validated", emailField.willValidate);
+        console.log("Empty value", emailField.validity.valueMissing);
+        console.log("Valid value", emailField.validity.valid);
+        console.log("Valid type", emailField.validity.typeMismatch);
+        console.log(emailField.validationMessage);
+      }
+    </script>
   </body>
 </html>
