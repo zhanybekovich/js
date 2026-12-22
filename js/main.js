@@ -1,19 +1,9 @@
 /**
- * Location
+ * navigator
  */
 
-console.log(location);
-console.log(location.href);
-console.log(location.origin);
-console.log(location.protocol);
-console.log(location.host);
-console.log(location.hostname);
-console.log(location.port);
-console.log(location.pathname);
-console.log(location.hash);
-console.log(location.search);
+console.log(navigator.appCodeName);
+console.log(navigator.appName);
+console.log(navigator.appVersion);
 
-// methods
-// location.assign("hello.com");
-// location.reload();
-// location.replace(url)
+// more on https://metanit.com/web/javascript/7.5.php
