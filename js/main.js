@@ -1,27 +1,19 @@
 /**
- * History API
+ * Location
  */
 
-// number of records in the history
-console.log(history.length);
+console.log(location);
+console.log(location.href);
+console.log(location.origin);
+console.log(location.protocol);
+console.log(location.host);
+console.log(location.hostname);
+console.log(location.port);
+console.log(location.pathname);
+console.log(location.hash);
+console.log(location.search);
 
-// state -> current record
-console.log(history.state);
-
-// go back
-history.back();
-
-// go forward
-history.forward();
-
-// fo
-history.go(2);
-history.go(-2);
-
-// add record to the history
-const state = { url: "/", title: "Home", decription: "Home Page" };
-history.pushState(state, state.title, state.url); // с url
-console.log(state); // {url: "/", title: "Home", decription: "Home Page"}
-
-// replace record
-// history.replaceState(state, title, [url])
+// methods
+// location.assign("hello.com");
+// location.reload();
+// location.replace(url)
