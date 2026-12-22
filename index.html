@@ -38,17 +38,6 @@
       <button type="submit" id="submit" name="submit">Register</button>
     </form>
 
-    <script>
-      const emailField = document.getElementById("email");
-      emailField.addEventListener("change", validateEmail);
-
-      function validateEmail() {
-        console.log("Can be validated", emailField.willValidate);
-        console.log("Empty value", emailField.validity.valueMissing);
-        console.log("Valid value", emailField.validity.valid);
-        console.log("Valid type", emailField.validity.typeMismatch);
-        console.log(emailField.validationMessage);
-      }
-    </script>
+    <script src="js/main.js"></script>
   </body>
 </html>
